@@ -20,7 +20,7 @@ brew install kubectl helm
 
 ## ArgoCD
 
-ArgoCD 차트는 GitOps를 위한 ArgoCD 관련 리소스를 가지고 있습니다.
+ArgoCD 차트는 GitOps를 위한 ArgoCD 관련 리소스들을 가지고 있습니다.  
 해당 차트는 ArgoCD가 관리하지 않기 때문에 사전에 수동으로 배포가 필요합니다.  
 참고로 ArgoCD 차트엔 애플리케이션(개발 및 프로덕션 환경) 차트와 글로벌 차트에 대한 `Application` 리소스들이 미리 정의되어 있으므로, 다른 차트는 ArgoCD에 의해 자동으로 배포됩니다.
 
