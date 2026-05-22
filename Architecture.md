@@ -1,5 +1,3 @@
-# Architecture
-
 ```mermaid
 flowchart LR
     GitHub["Retoday Chart"]
