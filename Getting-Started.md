@@ -30,8 +30,6 @@ ArgoCD 차트는 GitOps를 위한 ArgoCD 관련 리소스들을 가지고 있습
 helm install argo-cd ./argo-cd -n argo-cd --create-namespace --dependency-update 
 ```
 
-`argo-cd` 차트엔 애플리케이션(개발 및 프로덕션 환경)과 글로벌 차트에 대한 `Application`들이 미리 정의되어 있으므로, 다른 차트는 ArgoCD에 의해 자동으로 배포됩니다.
-
 ## Custom Resource Definition
 
 일부 의존성 차트에서는 CRD(Custom Resource Definition)를 가지고 있습니다.  
