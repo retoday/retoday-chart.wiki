@@ -14,7 +14,7 @@ flowchart LR
     GitHub --> ArgoCD
 ```
 
-Retoday 차트는 애플리케이션 워크로드(`application`), 클러스터 공통 인프라(`global`), GitOps 인프라(`argo-cd`)로 하위 차트를 분리한 구조를 가집니다.
+Retoday 차트는 애플리케이션 워크로드(Application), 클러스터 공통 인프라(Global), GitOps 인프라(ArgoCD)로 하위 차트를 분리한 구조를 가집니다.
 
 ## Directory Structure
 
