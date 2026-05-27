@@ -7,7 +7,7 @@ flowchart LR
     GitHub["Retoday Chart"]
     Application["Application Chart<div style="font-size:13px">API, MySQL, Redis, etc.</div>"]
     Global["Global Chart<div style="font-size:13px">Ingress Nginx Controller, Prometheus, Grafana, etc.</div>"]
-    ArgoCD["ArgoCD<div style="font-size:13px">ArgoCD, etc.</div>"]
+    ArgoCD["ArgoCD Chart<div style="font-size:13px">ArgoCD, etc.</div>"]
 
     GitHub --> Application
     GitHub --> Global
