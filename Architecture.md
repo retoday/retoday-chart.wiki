@@ -29,13 +29,14 @@ retoday-chart
 ├── global
 │   ├── Chart.yaml
 │   ├── values.yaml
-│   └── templates
+│   ├── templates
+│   └── resources # 정적 리소스
 │
 └── argo-cd
     ├── Chart.yaml
     ├── values.yaml
     ├── templates
-    └── scripts # 알림 템플릿 등의 스크립트
+    └── resources
 ```
 
 ArgoCD는 디렉토리 경로를 기반으로 하위 차트들을 구별하고 독립적인 `Application`으로 배포합니다.
