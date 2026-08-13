@@ -37,7 +37,7 @@ helm install argo-cd ./argo-cd -n argo-cd --create-namespace --dependency-update
 물론 [Helm 공식 문서](https://helm.sh/docs/v3/chart_best_practices/custom_resource_definitions)에 따르면, Helm은 차트 내의 `crds/`가 있는 경우, 해당 디렉토리 내의 `CustomResourceDefinition` 리소스들을 `templates/` 내 리소스들보다 먼저 설치합니다.  
 그래서 일반적으로 의존성 차트들은 `crds/` 내에 필요한 CRD들을 가지고 있으나, 이러한 컨벤션을 지키지 않는 의존성 차트(`templates` 내에 CRD를 정의하는 등)는 사전에 수동으로 CRD를 설치해야 합니다.
 
-현재는 `cert-manager` 의존성만이 이러한 경우에 속하며, 다음 커맨드를 통해 해당 의존성에 CRD들을 설치할 수 있습니다.
+다음 커맨드를 통해 해당 의존성에 CRD들을 설치할 수 있습니다.
 
 ```
 kubectl apply -f <CRD URI>
@@ -47,7 +47,7 @@ kubectl apply -f <CRD URI>
 
 | Dependency | CRD URI    |
 |--------------------|---------------|
-| `cert-manager`      | `https://github.com/cert-manager/cert-manager/releases/download/<version>/cert-manager.crds.yaml` |
+| | |
 
 
 ## Environment Variable
