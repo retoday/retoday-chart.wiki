@@ -5,9 +5,9 @@
 ```mermaid
 flowchart LR
     GitHub["Retoday Chart"]
-    Application["Application Chart\n<div style="font-size:13px">API, MySQL, Redis, etc.</div>"]
-    Global["Global Chart\n<div style="font-size:13px">Ingress Nginx Controller, Prometheus, Grafana, etc.</div>"]
-    ArgoCD["ArgoCD Chart\n<div style="font-size:13px">ArgoCD, etc.</div>"]
+    Application["Application Chart<br/> <div style="font-size:13px">API, MySQL, Redis, etc.</div>"]
+    Global["Global Chart<br/> <div style="font-size:13px">Ingress Nginx Controller, Prometheus, Grafana, etc.</div>"]
+    ArgoCD["ArgoCD Chart<br/> <div style="font-size:13px">ArgoCD, etc.</div>"]
 
     GitHub --> Application
     GitHub --> Global
